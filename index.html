@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LIMBER – Tipografía Fluida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="container">
+
+    <header class="header">
+        <h1>LIMBER</h1>
+        <p class="subtitle">Sistema tipográfico fluido con CSS Clamp</p>
+
+        <div class="controls">
+            <button onclick="toggleTheme()">🌗 Tema</button>
+            <button onclick="changeFontSize(-1)">A−</button>
+            <button onclick="changeFontSize(1)">A+</button>
+        </div>
+    </header>
+
+    <hr>
+
+    <article>
+        <h2>Introducción a la Fluidez</h2>
+        <p>
+            Este contenido utiliza un <strong>sistema tipográfico fluido</strong>.
+            El tamaño del texto se adapta progresivamente al ancho de la pantalla
+            usando la función <code>clamp()</code>.
+        </p>
+
+        <h3>Subtítulo Nivel 3</h3>
+        <p>
+            A diferencia de los media queries tradicionales, el escalado es continuo,
+            lo que mejora la experiencia de lectura en cualquier dispositivo.
+        </p>
+
+        <blockquote>
+            “El texto debe adaptarse al usuario, no el usuario al texto.”
+        </blockquote>
+
+        <h4>Subtítulo Nivel 4</h4>
+        <p>
+            Este enfoque es ideal para diseño moderno, accesibilidad y mantenimiento
+            de sistemas de diseño escalables.
+        </p>
+    </article>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
